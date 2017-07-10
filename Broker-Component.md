@@ -2,7 +2,7 @@
 
 ### Serialization 
 
-store client information, data nodes values, users, etc.
+Stores client information, data nodes values, users, etc.
 
 ```
 class Data {
@@ -17,7 +17,7 @@ readAll(); // figure out what to do with saved data when broker starts
 
 ### Authorization
 
-seen [Authorization](Authorization)
+See [Authorization](Authorization)
 
 ## Packages
 
@@ -27,32 +27,18 @@ raw network api -> binary data
 
 handshake
 
+###  responder API handler
 
-
-
-###  reqponder API handler
-
-maintain subscription and streams/queue
-
-accept requests from multiple streams
-
+Maintain subscriptions and streams and the queue. Accepts requests from multiple streams.
 
 ### responder Model handler
 
-maintain node hierachy and attribtues/ configs
-
-
-
-
-
+Maintains the node hierachy and attributes and configs
 
 ### requester API handler
 
-maintain single request 
-
+Maintains a single request 
 
 ### requester Model structure
 
-be used as request api parameters and results
-
-a placeholder to maintain collection of the api handler
+Used for request API parameters and results and as a placeholder to maintain the collection of the API handler.
