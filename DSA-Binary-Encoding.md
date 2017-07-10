@@ -1,19 +1,16 @@
 
-
 ## String Encoding
 
-in dsa header and other broker aware data structure, string > 32767 bytes are not supported. which means all paths, node names, attrubute/config names, permission tokens will be less than 32767 bytes.
+In the DSA header and other broker-aware data structures, strings are limited to a maximum length of 32767 bytes. Paths, node names, attribute names, config names, and permission tokens are subject to this length limit.
 
 * string length
-  * length 0 - 127, 1 bytes
-  * length 128 - 32767, 2 byte length (length | 0x8000)
+  * length 0 - 127, 1 byte
+  * length 128 - 32767, 2 bytes (length | 0x8000)
 * string data
 
 ## Key Value Pairs Encoding
 
-one key value pair can't be more than 32676 bytes, which is the key + data size.
-
-this limitation only applies to list method response and value header in subscription response
+A key/value pair cannot be longer than 32676 bytes (combined length of the key and its value). This limit applies only to list method responses and value headers in subscription responses.
 
 * total length
   * length 0 - 127, 1 bytes
@@ -21,5 +18,4 @@ this limitation only applies to list method response and value header in subscri
 * key length (same as string encoding)
 * key data
 * value data (msgpack encoding)
-
 
